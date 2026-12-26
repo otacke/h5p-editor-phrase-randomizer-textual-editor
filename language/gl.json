@@ -3,6 +3,6 @@
     "l10n.helpTextTitleMain": "Instrucións importantes",
     "l10n.helpTextTitleExample": "Exemplo",
     "l10n.helpTextIntroduction": "Crea bloques de segmentos, onde cada bloque estea separado por unha liña baleira.\nEn cada bloque, cada liña representa unha opción para o segmento.\nOpcionalmente, o título pódese definir comezando a liña con _title=_ seguido do título.\nA cor de fondo opcional do segmento pódese establecer comezando a liña con _color=_ seguido dun código de cor, p. ex. rgb(255, 0, 0) ou #ff0000.",
-    "l10n.helpTextExampleText": "amorodo\nframboesa\nmoreira\ntítulo=nome da baga\ncor=#c69e3b\n\nempanada\niogur\nmarmelada"
+    "l10n.helpTextExampleText": "amorodo\nframboesa\nmoreira\ntitle=nome da baga\ncolor=#c69e3b\n\nempanada\niogur\nmarmelada"
   }
 }
