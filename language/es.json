@@ -1,1 +1,8 @@
-{}
+{
+  "libraryStrings": {
+    "l10n.helpTextTitleMain": "Instrucciones importantes",
+    "l10n.helpTextTitleExample": "Ejemplo",
+    "l10n.helpTextIntroduction": "Crea bloques de segmentos, donde cada bloque está separado por una línea vacía.\nEn cada bloque, cada línea representa una opción para el segmento.\nOpcionalmente, el título se puede definir comenzando la línea con _title=_ seguido del título.\nEl color de fondo opcional del segmento se puede definir comenzando la línea con _color=_ seguido de un código de color, p. ej. rgb(255, 0, 0) o #ff0000.",
+    "l10n.helpTextExampleText": "fresa\nframbuesa\nmora ártica\ntitle=nombre de la baya\ncolor=#c69e3b\n\ntarta\nyogur\nmermelada"
+  }
+}
